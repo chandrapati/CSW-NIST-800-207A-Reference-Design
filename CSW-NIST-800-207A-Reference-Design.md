@@ -23,7 +23,7 @@ across satellite locations, multi-cloud environments, and partner
 boundaries; and security architects who already have an 800-207
 baseline and need to operationalize it.
 
-> If you haven't read the [800-207 runbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md)
+> If you haven't read the [800-207 ](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md)
 > yet, start there. 800-207A assumes you understand the seven tenets
 > and is concerned with *how the components actually wire together*.
 
@@ -585,9 +585,9 @@ Partner access model:
 
 ## Related Frameworks
 
-- [NIST SP 800-207 — ZTA Seven Tenets](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — the architectural prerequisite for 800-207A.
-- [CISA Zero Trust Maturity Model v2.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CISA-ZeroTrust/CSW-CISA-ZTMM-Technical-Runbook.md) — the maturity-tier view that maps onto the same logical components.
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — AC, SI, SC families that the PDP/PEP/PA/PIP architecture operationalises.
+- [NIST SP 800-207 — ZTA Seven Tenets](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — the architectural prerequisite for 800-207A.
+- [CISA Zero Trust Maturity Model v2.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/CISA-ZeroTrust/CSW-CISA-ZTMM-Reference-Design.md) — the maturity-tier view that maps onto the same logical components.
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — AC, SI, SC families that the PDP/PEP/PA/PIP architecture operationalises.
 
 ---
 
@@ -605,4 +605,4 @@ Partner access model:
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
